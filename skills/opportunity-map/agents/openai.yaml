@@ -1,0 +1,4 @@
+interface:
+  display_name: "机会地图 · GOD 复盘"
+  short_description: "从身边一件事出发，重新理解熟悉的关系，发现商家能创造的价值"
+  default_prompt: "用 $opportunity-map 陪我做一次 GOD 复盘。请一步一步来，轮到我选择时停下。"
