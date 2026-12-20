@@ -6,7 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "opportunity-map"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 ENTRY = f"{NAME}/SKILL.md"
 SOURCE = ROOT / "skills" / ENTRY
 DEST = ROOT / "dist" / f"{NAME}-workbuddy-v{VERSION}.zip"
